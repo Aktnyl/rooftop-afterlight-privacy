@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Closed Test — ROOFTOP: AFTERLIGHT (Android)</title>
+  <meta name="description" content="Join the 14-day Google Play closed test for ROOFTOP: AFTERLIGHT — a 2D silhouette rooftop skateboarding game across 35 levels and 7 districts. Offline, zero ads in v1.0.0.">
+  <meta property="og:title" content="ROOFTOP: AFTERLIGHT — Join the Android Closed Test">
+  <meta property="og:description" content="35 handcrafted rooftop levels • 7 districts • Tricks, rails & security bots • Offline • Zero ads in v1.0.0.">
+  <meta property="og:image" content="https://aktnyl.github.io/rooftop-afterlight-privacy/test/img/card.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0e18;
+      --card: #121728;
+      --card-2: #0f1423;
+      --border: #26314a;
+      --text: #e6ecf5;
+      --muted: #9aa7bd;
+      --cyan: #6ecfe0;
+      --gold: #eab97a;
+      --green: #52db8f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 80% -10%, rgba(110, 207, 224, 0.14), transparent 44%),
+                  linear-gradient(180deg, #0b0e18 0%, #101626 100%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      margin-bottom: 28px;
+    }
+    .kicker {
+      color: var(--cyan);
+      letter-spacing: 0.15em;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 8px 0 10px;
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.1;
+      color: #f6f8fc;
+    }
+    .lead {
+      font-size: 17px;
+      color: #cbd5e6;
+      margin: 0 0 16px;
+      max-width: 68ch;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .badge {
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(110, 207, 224, 0.10);
+      border: 1px solid rgba(110, 207, 224, 0.35);
+      color: var(--cyan);
+    }
+    .badge.gold {
+      background: rgba(234, 185, 122, 0.12);
+      border-color: rgba(234, 185, 122, 0.45);
+      color: var(--gold);
+    }
+    .badge.green {
+      background: rgba(82, 219, 143, 0.10);
+      border-color: rgba(82, 219, 143, 0.40);
+      color: var(--green);
+    }
+    .hero-card {
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      display: block;
+      margin: 22px 0 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 20px;
+      color: var(--gold);
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+    .step {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .step-num {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      font-weight: 700;
+    }
+    .step h3 {
+      margin: 4px 0 6px;
+      font-size: 16.5px;
+      color: #f6f8fc;
+    }
+    .step p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    a.btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 14px;
+      border-radius: 10px;
+      background: rgba(234, 185, 122, 0.16);
+      border: 1px solid rgba(234, 185, 122, 0.65);
+      color: var(--gold);
+      transition: transform 0.12s ease, background 0.12s ease;
+    }
+    a.btn:hover {
+      background: rgba(234, 185, 122, 0.28);
+      transform: translateY(-1px);
+    }
+    a.btn.cyan {
+      background: rgba(110, 207, 224, 0.14);
+      border-color: rgba(110, 207, 224, 0.60);
+      color: var(--cyan);
+    }
+    a.btn.cyan:hover {
+      background: rgba(110, 207, 224, 0.24);
+    }
+    a.btn.green {
+      background: rgba(82, 219, 143, 0.14);
+      border-color: rgba(82, 219, 143, 0.60);
+      color: var(--green);
+    }
+    a.btn.green:hover {
+      background: rgba(82, 219, 143, 0.24);
+    }
+    .note {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.03);
+      border-left: 3px solid var(--cyan);
+      padding: 10px 14px;
+      border-radius: 6px;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .features li {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 14px;
+    }
+    .features strong {
+      display: block;
+      color: #f6f8fc;
+      margin-bottom: 3px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+    .gallery figure {
+      margin: 0;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .gallery img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .gallery figcaption {
+      padding: 8px 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    code {
+      background: rgba(255, 255, 255, 0.06);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 12.5px;
+      color: #dce6f5;
+      word-break: break-all;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    footer a { color: var(--cyan); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="kicker">Veyra City // Android Closed Test (v1.0.0)</div>
+      <h1>ROOFTOP: AFTERLIGHT</h1>
+      <p class="lead">
+        A 2D silhouette side-scrolling skateboarding adventure across the rooftops of Veyra City. Help test our closed release for 14 days on Google Play — keep it installed, open it briefly every couple of days, and share any feedback!
+      </p>
+      <div class="badges">
+        <span class="badge gold">12+ Testers Needed • 14 Days</span>
+        <span class="badge">35 Levels • 7 Districts</span>
+        <span class="badge green">Zero Ads • Zero IAP (v1.0.0)</span>
+        <span class="badge">Offline-Friendly</span>
+      </div>
+    </header>
+
+    <img class="hero-card" src="img/card.png" alt="ROOFTOP: AFTERLIGHT closed test preview">
+
+    <section>
+      <h2>How to Join (3 Quick Steps)</h2>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <div class="step-num">Step 1</div>
+            <h3>Join the Tester Group</h3>
+            <p>Join using the same Google account you use in the Play Store. Group: <code>rooftop-afterlight-testers@googlegroups.com</code></p>
+          </div>
+          <a class="btn" href="https://groups.google.com/g/rooftop-afterlight-testers" target="_blank" rel="noopener">Join Google Group</a>
+        </div>
+        <div class="step">
+          <div>
+            <div class="step-num">Step 2</div>
+            <h3>Opt In on Google Play</h3>
+            <p>Tap <strong>Become a tester</strong> on the web opt-in page so Google Play grants your account access.</p>
+          </div>
+          <a class="btn cyan" href="https://play.google.com/apps/testing/com.veyrastudios.rooftopafterlight" target="_blank" rel="noopener">Become a Tester</a>
+        </div>
+        <div class="step">
+          <div>
+            <div class="step-num">Step 3</div>
+            <h3>Install &amp; Keep for 14 Days</h3>
+            <p>Download from Google Play, try a level or two, and keep it installed for 14 continuous days.</p>
+          </div>
+          <a class="btn green" href="https://play.google.com/store/apps/details?id=com.veyrastudios.rooftopafterlight" target="_blank" rel="noopener">Open in Play Store</a>
+        </div>
+      </div>
+      <div class="note">
+        <strong>Seeing "App not available" or "Item not found"?</strong> Complete <strong>Step 1</strong> and <strong>Step 2</strong> with the exact same Google account first, then wait 1–2 minutes and retry Step 3. (If our Closed Testing release is still finalizing Google review, check back shortly!)
+      </div>
+    </section>
+
+    <section>
+      <h2>What's Included in v1.0.0</h2>
+      <ul class="features">
+        <li><strong>35 Handcrafted Levels</strong>Seven atmospheric rooftop chapters from <em>First Light</em> to <em>Afterlight</em>.</li>
+        <li><strong>Skate Mechanics</strong>Flips, manuals, rail grinds, boost, ramps, moving platforms, and steam updrafts.</li>
+        <li><strong>Bots &amp; Rival Runs</strong>Evade Watcher Drones and Warden security bots, plus race rivals across skybridges.</li>
+        <li><strong>Clean Indie Experience</strong>No ads, no in-app purchases, and works offline in this closed test release.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <div class="gallery">
+        <figure>
+          <img src="img/01_main_menu.png" alt="Main Menu">
+          <figcaption>Main Menu — Veyra City skyline</figcaption>
+        </figure>
+        <figure>
+          <img src="img/03_ch2_warden_zone.png" alt="Warden Zone">
+          <figcaption>Chapter 2 — Industrial Warden zone</figcaption>
+        </figure>
+        <figure>
+          <img src="img/05_ch4_above_clouds.png" alt="Above the Clouds">
+          <figcaption>Chapter 4 — Above the Clouds</figcaption>
+        </figure>
+        <figure>
+          <img src="img/08_style_and_gear.png" alt="Skate Garage and Gear">
+          <figcaption>Skate Garage — Boards, Style &amp; Gear</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Send Feedback or Trade Tests</h2>
+      <p style="margin:0 0 10px;">
+        Found a bug, tricky jump, or touch-control issue? Email feedback (or send your own closed-test link if you'd like to swap 14-day tests!):
+      </p>
+      <p style="margin:0;">
+        <a class="btn cyan" href="mailto:hangingclock.carboncore@gmail.com?subject=ROOFTOP%3A%20AFTERLIGHT%20Closed%20Test%20Feedback">Email Feedback</a>
+      </p>
+    </section>
+
+    <footer>
+      <span>Hanging Clock Studios &bull; Package: <code>com.veyrastudios.rooftopafterlight</code></span>
+      <span><a href="../">Privacy Policy</a></span>
+    </footer>
+  </main>
+</body>
+</html>
